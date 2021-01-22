@@ -57,5 +57,20 @@ These walkthroughs should include*
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
+1. Health doesn't change.
+2. Was displaying null instead of the item change.
+3. Points were not adding to the score as you progress through the game.
+4. Rooms weren't changing.
+5. Direction problems (North, South, East, West)
+6. Items were not getting picked up, it was still in the room after leaving.
+7. Command word take was not working.
+8. Ending wasn't working, game carried on.
+9. Failed ending wasn't working, carried on the last room but you can't move.
+10. Map wasn't working, didn't show up when asked to.
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. Maybe have a more advanced storyline for the user to enjoy.
+2. Add monsters into the game to make it more fun.
+3. Add the command word "drop items" so that the user can decide what items they do or do not have in their inventory.
+4. Add a lock command on certain rooms so that you need to go through the game a specific way to make it harder. 
+5. Add a more advanced map to make it easier for the user to read.
