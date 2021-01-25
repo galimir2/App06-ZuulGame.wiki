@@ -40,9 +40,27 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | North from home  | "Go North" from home  | Enter Outside | You will go north and enter outside | It works |    
+| 02 | East from Outside | "Go East" from outside  | Enter Park | you will go east and enter the park | It works |    
+| 03 | Wrong Direction | "Go south" from home | No door | There is no door! | It works | 
+| 04 | Look for item | "Look" | Items in room | You found the axe | It works | 
+| 05 | Take item | "Take" | You have picked up the axe | You will pick up the axe | It works | 
+| 06 | Statistic change | "Your Statistics" | Score should change | Your score has changed | It works | 
+| 07 | Take item | "Take" | You have picked up the axe | You will pick up the axe | It works | 
+| 08 | West from Park | "Go West" from Park | Go back outside | You went back outside | It works | 
+| 09 | Take item | "Take" | You have picked up the axe | You will pick up the axe | It works | 
+| 10 | Help | "help" | "Your command words are" | You will get a list of commands | It works | 
+| 11 | Introduction | "Welcome to the Zombie Apocalypse..." | The introduction should pop up  | The introduction showed up when the game was run | It works | 
+| 12 | Wrong command | "hello" | Error message | "I don't know what you mean..." | It works | 
+| 13 | Go without direction | "Go" | Should ask you where | "Go where?" | It works | 
+| 14 | Pick command | "Pick" | A wrong command comes up in help list | Wrong command was displayed | It works | 
+| 15 | Functional Rooms | "Look" | Tells you that there are no items | Items in room: None | It works | 
+| 16 | Take | "Take" | You have picked up nothing | You won't pick up an item and the score will not change | It works | 
+| 17 | Functional Rooms | "Go North, East, South, West" | All the rooms should be working | You are able to go in all the rooms | It works |
+| 18 | Ending message | "Exit" | Ending message should show up | Ending message shows up | It works | 
+| 19 | Running the game | "VOID Run" | The game should start | You will start the game | It works | 
+| 20 | Quitting the game | "Quit" | The game should close | The game closes | It works | 
+
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
