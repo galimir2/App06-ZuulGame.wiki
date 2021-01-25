@@ -60,7 +60,7 @@ The design must be an extension of this basic design.
 | 18 | Ending message | "Exit" | Ending message should show up | Ending message shows up | It works | 
 | 19 | Running the game | "VOID Run" | The game should start | You will start the game | It works | 
 | 20 | Quitting the game | "Quit" | The game should close | The game closes | It works | 
-
+[Testing.txt]() 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
