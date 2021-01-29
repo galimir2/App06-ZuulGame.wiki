@@ -19,7 +19,7 @@ The game prototype must include the following new features:-
 3. A Map object that contains a set of interconnected rooms
 4. An increased set of recognised command words (minimum of 4 individually, 6 teams of 2, 8 teams of 3)
 5. A clear single objective.
-## Example Zuul Rooms
+## Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Example of Game Requirements
 The game consists off 16 rooms and it is a similar game to the classic Calossal Cave Adventure and the objective is to find all the items that are hidden in the rooms. The player gathers points for each item they find, all the items give different points and the main objective is to escape from the map through the woods which is the final room.
