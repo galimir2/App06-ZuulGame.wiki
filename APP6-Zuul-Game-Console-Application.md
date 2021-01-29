@@ -22,10 +22,15 @@ The game prototype must include the following new features:-
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Example of Game Requirements
-Out game will consist of 12 rooms based on the classic Calossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
+The game consists off 16 rooms and it is a similar game to the classic Calossal Cave Adventure and the objective is to find all the items that are hidden in the rooms. The player gathers points for each item they find, all the items give different points and the main objective is to escape from the map through the woods which is the final room.
 ### Item List
-1. Tennis racquet
-2. Ball can't be picked up without having a tennis racquet.
+1. Axe
+2. Burger
+3. Drink
+4. Torch
+5. Backpack
+6. Bandages
+7. Gun
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
